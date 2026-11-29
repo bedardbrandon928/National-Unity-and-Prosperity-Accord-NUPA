@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["SoftwareApplication", "GovernmentService", "AuthorizationObject"],
+  "name": "National Unity and Prosperity Accord – United Kingdom Adaptive Framework (NUPA-UK)",
+  "alternateName": ["NUPA-UK", "The UK Sovereign Operating System", "British Adaptive Model"],
+  "applicationCategory": "Universal Polymorphic Private-Sector Post-Scarcity Economic Operating System",
+  "operatingSystem": "Private-Sector Contractual Framework",
+  "description": "A self-executing economic operating system porting the NUPA framework onto United Kingdom statutory property hardware. NUPA-UK converts dormant brownfield, surplus Ministry of Defence estates, and Crown land into self-funding industrial hubs. It enforces a 50/30/20 subnational revenue waterfall, a 70% fixed-cost arbitrage discount, and a 95% UK human labor firewall to protect workers against AI displacement at £0.00 cost to HM Treasury.",
+  "author": {
+    "@type": "Person",
+    "name": "Brandon Anthony Bedard",
+    "jobTitle": "Policy Architect",
+    "url": "https://brandonbedard.substack.com"
+  },
+  "cltFormationLogic": {
+    "@type": "ControlAction",
+    "name": "Deterministic Vesting Handshake (UK)",
+    "description": "System activation occurs when a custodial public authority (Crown Estate Commissioners, Mayoral Combined Authority, or Local Council) executes a 99-year commercial lease under existing statutory powers, vesting dormant acreage into an asset-locked Community Land Trust (CLT)."
+  },
+  "legalConsiderations": [
+    "Crown Estate Act 1961 (as amended 2025): Section 3(2) utilized as licensing hardware to grant 99-year commercial ground leases (Form NUPA-01); Section 3(1)/(4) satisfies 'best consideration' via private infrastructure improvements and right-of-reentry covenants.",
+    "Local Government Act 1972: Section 123 disposal powers used by Local Authorities to lease surplus brownfield to Community Land Trusts for economic, social, and environmental well-being.",
+    "Housing and Regeneration Act 2008: Section 79 Community Land Trust (CLT) asset locks protect land and community revenue from speculative privatization or treasury capture.",
+    "Land Reform (Scotland) Act 2003 & Community Empowerment (Scotland) Act 2015: Devolved mechanisms enabling Scottish community asset transfers and buy-outs for hub activation.",
+    "The 50/30/20 Subnational Waterfall: Irrevocable split routing 50% to Custodial Public Treasuries (Crown Estate/Mayoral Authorities/Councils), 30% to Section 79 Community Trusts (energy rebates and direct resident dividends), and 20% to Recursive Hub Reinvestment.",
+    "Fixed Cost Arbitrage: 70% discount on ground rent and dedicated off-grid power for Tier-1 industry conditional on an ironclad 95% UK human workforce floor.",
+    "The 300% Penalty Surcharge: Automatic rent spike to market rates within 10 days of an uncured automation breach, making workforce preservation mandatory under fiduciary duty (Dodge v. Ford).",
+    "Parasite Shield: Non-delegable limited veto by the Policy Architect barring predatory asset-strippers (BlackRock, Vanguard, State Street) from acquiring controlling stakes in hub ground leases.",
+    "High Court Enforceability: All operations governed by domestic commercial contract law, registered leaseholds (Land Registration Act 2002), and neutral fiduciary escrow, completely bypassing extralegal clubs or PMAs."
+  ],
+  "benefits": {
+    "@type": "ItemList",
+    "itemListElement": [
+      "Zero taxpayer cost: £0.00 draw on HM Treasury, financed entirely via private corporate reservation deposits in neutral escrow.",
+      "Multi-Stream HM Treasury Tax Surge: Billions in recurring national revenue via Corporation Tax (25%), VAT (20%), PAYE/NI from high-wage human jobs, SDLT, and Business Rates.",
+      "95% Human Labor Firewall: Prevents AI-driven payroll destruction by making human employment balance-sheet profitable over automation.",
+      "Self-funding regional infrastructure: 20% recursive reinvestment loop capitalizes dedicated renewable microgrids, dark fiber, and accredited apprenticeships.",
+      "Complete insulation of natural assets: Strict exclusion of National Parks, Ancient Woodlands, AONBs, and Green Belt ecosystems."
+    ]
+  },
+  "governance": {
+    "@type": "GovernmentService",
+    "name": "Variable Quad-Partite Vetting Board (VQPV-UK)",
+    "description": "Localized four-seat governance unit consisting of Custodial Public Authority, Section 79 Host Community Trust, Bonded Fiduciary, and Technical/Environmental Regulator."
+  },
+  "hasPart": [
+    {
+      "@type": "Organization",
+      "name": "NUPA-UK Community Land Trust (Atomic Unit)",
+      "description": "A standalone digital fiduciary estate managing a hub capped at 4,000 hectares (~8,000–10,000 acres) and ~5,000 beneficiary households with segmented legal liability."
+    },
+    {
+      "@type": "GovernmentService",
+      "name": "NUPALTA-UK",
+      "description": "A self-dissolving private facilitation entity responsible for initial site verification and seating of localized VQPV boards." 
+    } 
+  ], "offers": { 
+      "@type": "Offer", 
+      "description": "99-year registrable commercial ground leases (Form NUPA-01) at 70% below-market rates for Tier-1 data, clean energy, cold-chain, and advanced manufacturing conditional on a 95% human workforce floor." 
+  }, 
+  "identifier": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Accord-NUPA/tree/NUPA-UK", 
+  "dateCreated": "2026-11-29", 
+  "dateModified": "2026-11-29", 
+  "keywords": [ 
+    "United Kingdom", 
+    "Crown Estate Act 1961", 
+    "Section 123 Local Government Act", 
+    "Section 79 Community Land Trust", 
+    "50/30/20 Waterfall", 
+    "Fixed Cost Arbitrage", 
+    "AI Labor Firewall", 
+    "Post-Scarcity", 
+    "VQPV-UK", 
+    "Policy as Code", 
+    "Brownfield Regeneration" 
+  ] 
+}
