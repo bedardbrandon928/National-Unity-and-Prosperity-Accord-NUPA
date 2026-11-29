@@ -1,207 +1,111 @@
-# National Unity and Prosperity Accord (NUPA)
-### A Self-Funding, Sovereign Economic Operating System
+# NUPA-UK: United Kingdom Statutory Hardware & Architecture Specification (2026)
 
-## Executive Overview
-The National Unity and Prosperity Accord (NUPA) is an open-source, private-sector economic operating system designed to solve the accelerating AI labor displacement crisis and discharge structural debt at **$0.00 taxpayer cost**. 
-
-Rather than relying on fragile political promises, new taxes, or bureaucratic welfare programs, NUPA operates through **private contract law**, **existing property statutes**, and **99-year commercial ground leases**.
-
----
-
-## The Core Problem
-1. **The Automation Cliff:** As artificial intelligence and autonomous systems scale, corporations face a legal fiduciary duty (*Dodge v. Ford Motor Co.*) to cut labor costs and eliminate human payroll.
-2. **The Failure of Politics:** Traditional legislative bills take years to pass, get watered down by lobbyists, and are easily dismantled by subsequent administrations.
-3. **The Dependency Trap:** Universal Basic Income (UBI) leaves citizens dependent on a centralized state check that can be conditioned, inflated away, or revoked.
+**Protocol:** National Unity and Prosperity Accord — United Kingdom Adaptation (`NUPA-UK`)  
+**Document Type:** Jurisdictional Statutory Hardware & Execution Specification  
+**Classification:** Open-Source Economic Operating System (`Polymorphic Universal Protocol`)  
+**Target Jurisdictions:** England, Wales, Scotland, and Northern Ireland  
 
 ---
 
-## The Structural Solution: Policy as Code
+## 1. Executive Architecture: Separating Kernel from Statutory Hardware
 
-### 1. Sovereign Activation (Zero Taxpayer Risk)
-Under existing federal statutory authority (**28 U.S.C. § 1505 / The Indian Tucker Act**), dormant, non-conservation public land managed by the Bureau of Land Management (capped at 10% / 24.5M acres total) is licensed to Sovereign Tribal Nations via a voluntary **Memorandum of Sovereign Understanding (MOSU)**. Designed so that all 574 federally recognized Tribal Nations can participate, each managing up to five or six hubs (~40,000 aggregate acres).
-* The Host Tribe holds **absolute veto power** over all commercial leases and tenant selection.
-* Zero tribal, sacred, or reservation land is encumbered.
-* The remaining 90% of federal holdings (~220.5M acres) are permanently locked into untouchable conservation easements.
+`NUPA-UK` ports the National Unity and Prosperity Accord onto pre-existing United Kingdom property, Crown land, local authority disposal, and Community Land Trust (CLT) statutes. Rather than waiting for new Acts of Parliament, new Whitehall quangos, or deficit-financed Treasury borrowing, `NUPA-UK` operates entirely through **private commercial contract law**, **registered long-term leasehold estates**, and **neutral fiduciary escrow**.
 
-### 2. The Atomic Unit Mandate (Decentralized Hub Architecture)
-Instead of creating a massive, centralized bureaucracy, development is strictly modular:
-* **The 8,000-Acre Saturation Guardrail:** Development is subdivided into **3,000 independent, decentralized hubs capped at exactly 8,000 acres each** (with a cap of 5,000 verified beneficiary households per hub). 
-* **Independent VQPV Governance:** Each individual hub is governed by its own localized, four-seat **Variable Quad-Partite Vetting (VQPV) Board**:
-  1. **Tribal Representative:** Holds Sovereign Seniority and the absolute, unassailable veto over all leases and operations.
-  2. **Beneficiary Representative:** Protects the equity and lineage dividend interests of local descendants.
-  3. **Local Government Official:** Regulatory liaison (e.g., local council or sheriff) ensuring full compliance with OSHA, EPA, and local safety standards (holds no veto; can raise regulatory red flags).
-  4. **Bonded Fiduciary Expert:** Independent financial specialist managing neutral escrow accounts and quarterly distributions.
-* **Segmented Liability:** Because each hub is an autonomous Community Land Trust (CLT) with its own board, an administrative issue or breach in one hub never affects or stalls the neighboring hubs.
-
-### 3. Fixed Cost Arbitrage (Protecting Human Labor)
-To prevent mass automation, participating commercial tenants (solar/wind microgrids, hyperscale data infrastructure, advanced manufacturing, and logistics) receive an asset-backed **70% discount on land and power overhead** compared to standard market rates.
-
-### 4. The 95% Human Labor Firewall
-To maintain the 70% overhead discount, corporate tenants must contractually preserve a **95% human workforce ratio** across all job tiers. 
-* **The 300% Penalty:** If a corporation replaces human staff with automated systems below the threshold, the 70% discount is revoked, and rent immediately spikes by **300% back to market rates** after a 10-day notice. 
-* This turns automation into a ruinous balance-sheet loss, making human labor mathematically more profitable than machines.
-
-### 5. The 40/40/20 Recursive Reinvestment Waterfall
-All ground lease revenue bypasses central government pooling into independent, neutral escrow, automatically distributing through a hard-coded model:
-* **40% directly to the Host Tribal Nation** (restoring permanent economic autonomy and settling historical claims).
-* **40% directly to verified descendants of the 1865 property debt** (settling historic restitution as an unseizable, non-dilutable private property right under probate law).
-* **20% permanently ring-fenced on-site** for captive microgrids, physical infrastructure maintenance, and workforce education.
-
----
-
-## Macroeconomic Solvency Without Taxation (The Septuple Stream)  
-While the government collects $0 in land rent, activating these hubs generates an estimated **$5.11 trillion "Septuple Stream" tax windfall** for the U.S. Treasury over 10 years (via new payroll, corporate, income, velocity sales, construction, secondary business, and capital gains taxes). This creates a mathematical off-ramp for the $40T+ national debt and makes social safety nets such as Social Security and Medicare solvent.
-
----
-Current U.S. Snapshot (March 2026)
-
-• National Debt: ~ $39.1 trillion (gross); crossed $39T in mid-March, up ~$2.64T year–over–year and growing at $7.23B/day. Debt held by the public is ~$31.3T.  
-• FY2026 Deficit: On track for ~$1.9T (CBO baseline); already $1T+ in the first five months.  
-• GDP Growth: Projected ~2.2% for 2026.  
-• Unemployment: 4.4% (February 2026 data; recent job losses of 92K).  
-• Core Problems (per NUPA analysis and public data) : Rising interest payments (~$1T+/year soon), AI-driven payroll-tax erosion (“AI Tax Cliff”), and reliance on a shrinking tax base.  
-
-| Aspect | Current U.S. Economic System (Legacy / LEOS) | NUPA Framework (40/40/20 Private Operating System) |
+| System Layer | Classification | Operational Role in `NUPA-UK` |
 | :--- | :--- | :--- |
-| **Debt Discharge** | Ongoing borrowing + fiscal tweaks; debt at $39T+ and rising. Deficits $1.9T in FY2026. No zero-cost exit. | Discharges the full national debt (~$39T today) at zero taxpayer cost via land-utility volume surge. Median discharge 2037 (99.99999% probability by 2038 per Monte Carlo). |
-| **Revenue Model** | Tax-heavy (income, corporate, payroll, etc.). Vulnerable to "AI Tax Cliff" (projected 40% payroll-tax drop by 2030). | Self-funding private model: 40% Sovereign Royalty (Tribal Nations + veto), 40% Beneficiary Dividend (forensically verified), 20% recursive reinvestment. +1% perpetual Framework Usage Fee (direct to independent escrow, never to Treasury). No tax base required. |
-| **AI / Job Protection** | No structural incentive. AI adoption accelerates productivity but risks mass displacement and tax-base collapse. | Fixed Cost Arbitrage Firewall: Makes human labor 70% cheaper than robots on NUPA land. Corporations voluntarily prioritize U.S. workers to keep the Sovereign Rate discount. Creates permanent "Blue-Collar Firewall." |
-| **Land Use & Infrastructure** | ~24 million acres of dormant BLM land sit idle. Infrastructure funded via federal budgets/loans/taxes. | Converts exactly those 24M BLM acres into 3,000 self-funding hubs (8,000 acres each). 20% of rent recursively rebuilds power, roads, security inside each hub. "Self-funding infinite wealth engines." |
-| **Government Role / Leakage** | Centralized: Rents/taxes flow through Washington → leakage, political discretion, policy somersaults. | Taxpayer Shield + Voluntary Opt-In: Rent never touches Treasury. Runs under private contract/IP law (NUPA-01 lease). "Scale-invariant" and elite-capture resistant. |
-| **Funding Mechanism** | Taxpayer-funded budgets + debt issuance. | Private only: 1% Architect Fee + 40/40/20 waterfall. No new taxes or spending required. |
-| **Resilience (Monte Carlo)** | Exposed to interest-rate spikes, AI shocks, black swans. No published 99.99999% survival modeling. | 10M–100M Monte Carlo runs (retuned March 2026): 99.99999% black-swan survival rate. 6,480× above global collapse threshold. Even survives nuclear-war-level shocks. |
-| **Activation** | Requires continuous Congressional action and political will. | Voluntary corporate opt-in via standardized NUPA-01 lease. Only needs DOI/BLM licensing recognition + Effectiveness Certificate. Self-dissolving once running (NUPA_LTA sunsets). |
-| **Wealth Transfer** | Concentrated in coastal/tech hubs, inequality persists. | ~$3T+ direct Tribal wealth transfer + $2.2T federal tax-surge secondary benefit (Gemini-validated, March 2026). |
-
-Bottom-Line Takeaway
-
-The current system is a tax-and-debt engine that is mathematically hitting its limits: interest payments are exploding, the tax base is fragile to AI, and idle federal land generates zero value. NUPA is engineered as the first complete private-sector post-scarcity operating system that turns that same idle land into self-bootstrapping wealth engines — without raising taxes, without new spending, and without political gatekeeping once the first leases activate.
-
-In short:
-
-• Current system = finite tax base → growing debt spiral + AI vulnerability → Total System Collapse Before 2035
-
-• NUPA = infinite land-derived revenue loops + built-in human-labor shield + zero taxpayer cost → Absolute Debt Discharge Between 2035 - 2039 → Infinite Federal Surplus Post-2040
+| **Core Economic Kernel** | **Immutable** | Fixed Cost Arbitrage (70% land/power discount), 95% Human Labor Firewall, 300% breach surcharge, 99-year Form NUPA-01 ground leases, Neutral Administration Escrow, 20% Recursive Reinvestment Loop, Atomic Unit caps, and the Parasite Shield veto. |
+| **Statutory Hardware** | **Localized (UK)** | Crown Estate leasing powers, Local Authority Section 123 disposal consents, Section 79 Community Land Trusts with statutory asset locks, and Scottish community land buy-out mechanisms. |
 
 ---
 
-# The NUPA Architecture: Complete Publication Index
-### By Brandon Anthony Bedard (`brandonbedard.substack.com`)
+## 2. The Immutable Kernel (Non-Negotiable Mechanics)
 
-An open-source, polymorphic economic operating system designed to discharge sovereign debt, secure human labor against algorithmic displacement, and settle historical restitution—at **$0.00 taxpayer cost**.
+Every `NUPA-UK` hub enforces the exact mathematical and contractual invariants required to prevent corporate capture, labor displacement, and public-fund diversion:
 
----
-
-### What You Are Reading
-
-**The legacy economic operating system is bankrupt, brittle, and running out of road.** We are staring down a \$40+ trillion national debt wall, an algorithmic wave preparing to wipe out millions of human jobs, and a political apparatus trapped in circular theater. Begging Congress for legislative charity, proposing un-fundable welfare schemes, or hoping the next election cycle miraculously fixes broken hardware is a dead end.
-
-**The National Unity and Prosperity Accord (NUPA) takes a completely different path: policy as code.** By utilizing private contract law, 99-year commercial ground leases, and off-grid renewable microgrids on dormant federal land, NUPA builds a parallel, post-scarcity production engine. It flips corporate fiduciary duty (*Dodge v. Ford*) on its head—offering hyperscalers and industrial tenants a 70% land and power discount only if they maintain an ironclad 95% human labor firewall. It settles historical property defaults through direct probate inheritance, restores sovereign seniority to Host Nations, and generates trillions in non-taxpayer revenue to permanently secure national safety nets—all at **\$0.00 cost to the public**.
-
-**Below is the complete architectural archive.** These 28 essays document the mechanics, the financial modeling, the stress tests, and the international adaptations of the framework. You won’t find partisan talking points or moralizing here—only executable legal code, balance-sheet forcing functions, and the structural blueprints for human survival.
-
----
-
-### I. Core Mechanics, Activation & Architecture
-* **[The Economic “Software Patch”](https://brandonbedard.substack.com)** — The foundational breakdown of NUPA’s zero-taxpayer-cost engine and the transition from legislative reform to executable code.
-* **[The Technical Trojan Horse](https://brandonbedard.substack.com)** — How hard-coded private contract law decouples state policy from billionaire and donor-class leverage.
-* **[Stop Waiting for Permission (Part I)](https://brandonbedard.substack.com)** — Bypassing traditional political gatekeepers via single-sign sovereign opt-in compacts.
-* **[Stop Waiting for Permission (Part II)](https://brandonbedard.substack.com)** — The deployment blueprint: moving from theoretical whitepapers to active ground execution.
-* **[The Spreadsheet of Survival](https://brandonbedard.substack.com)** — The mathematical engine: stress-test simulations, FASL protocols, VQPV boards, and the 40/40/20 escrow waterfall.
-* **[The Omniverse Eternal Fortress](https://brandonbedard.substack.com)** — Mathematical proof demonstrating why NUPA is the sole non-inflationary exit ramp for the 2026 fiscal wall.
-* **[The Omni-Partisan Blueprint](https://brandonbedard.substack.com)** — Replacing bipartisan ideological compromise with private contract hardware that satisfies all political factions simultaneously.
-* **[The Architectural Endgame](https://brandonbedard.substack.com)** — What happens after national debt discharge: post-scarcity production and sovereign stability.
-* **[The First Domino](https://brandonbedard.substack.com)** — Why modern political statutes fail and how policy-as-code starts the chain reaction.
-* **[A Request for Collaboration on A Human-First Framework](https://brandonbedard.substack.com)** — The open invitation to systems architects, legal scholars, and quantitative auditors to red-team the repository.
+1. **Fixed Cost Arbitrage (70% Overhead Discount):**  
+   Qualifying Tier-1 corporate tenants (renewable energy generators, sovereign AI/data centers, cold-chain agro-processors, advanced logistics, and clean manufacturers) receive a **70% reduction** on 99-year commercial ground rent and dedicated off-grid power costs. Corporate boards are fiscally compelled to execute these leases under fiduciary duty to maximize shareholder returns.
+2. **The 95% Human Labor Firewall:**  
+   To retain the 70% ground-lease discount, tenants must legally bind themselves to a **95% UK human workforce floor** (with a 10% five-year lifecycle cost-parity rule prohibiting opportunistic automation). Any unauthorized breach triggers a **10-day cure window**; if uncured, ground rent automatically spikes by **300% to full market rates**, immediately eliminating balance-sheet savings.
+3. **99-Year Bankable Ground Leases (`Form NUPA-01`):**  
+   Ground leases are structured as registrable commercial estates under the **Land Registration Act 2002** (England & Wales) or **Land Registration etc. (Scotland) Act 2012**, providing institutional bankability while shielding hub operations from shifting Westminster or devolved political administrations.
+4. **Neutral Administration Escrow & 20% Recursive Hardware Loop:**  
+   All corporate bootstrap deposits and ongoing ground rents flow directly into a segregated, bonded UK fiduciary escrow account—never into central ministerial budgets. **20% of gross ground rent** is automatically retained on-site inside a Recursive Reinvestment Fund to capitalize off-grid solar/battery microgrids, dark fiber, water treatment, and technical apprenticeships at **£0.00 cost to HM Treasury**.
+5. **Atomic Unit Containment & VQPV Governance:**  
+   Hubs are strictly bounded as self-contained atomic units (capped at **4,000 hectares / ~8,000–10,000 acres** and **~5,000 beneficiary households**), governed locally by a **Four-Seat Variable Quad-Partite Vetting (VQPV)** board (Custodial Authority, Host Community Trust, Bonded Fiduciary, and Technical/Environmental Regulator) with segmented legal liability.
+6. **The Parasite Shield (Non-Delegable Veto):**  
+   The Policy Architect retains a permanent, non-delegable limited veto barring predatory private equity rollups, asset-stripping conglomerates, and institutional sovereign-land aggregators (e.g., BlackRock, Vanguard, State Street) from acquiring controlling interests in hub ground leases or CLT boards.
 
 ---
 
-### II. Labor Defense, AI Disruption & Human Sanctuaries
-* **[The Human Sanctuary is Not a Robot Ban](https://brandonbedard.substack.com)** — The mechanics of the 95% human labor firewall and the 300% rent spike penalty against algorithmic displacement.
-* **[Where Are the "Unimagined Jobs"?](https://brandonbedard.substack.com)** — Refuting legacy tech-optimist retasking myths with hard labor data.
-* **[Stop Trying to Appeal to Corporate Morality](https://brandonbedard.substack.com)** — Weaponizing corporate fiduciary duty (*Dodge v. Ford*) to make human preservation the most profitable C-suite decision.
-* **[Reproductive Sovereignty as Infrastructure](https://brandonbedard.substack.com)** — Hard-coding women's economic autonomy and emergency healthcare into commercial lease covenants as non-negotiable fault-tolerance layers.
-* **[The Infrastructure of Dignity](https://brandonbedard.substack.com)** — Structuring un-siphonable, non-conditional safety nets for disabled citizens and veterans.
-* **[The UBI Propaganda Pipeline](https://brandonbedard.substack.com)** — Exposing why unconditional fiat cash transfers without underlying asset control cause runaway inflation.
-* **[The UBI Trojan Horse of the Leisure Class](https://brandonbedard.substack.com)** — How elite-backed UBI proposals function as corporate pacification tools rather than true sovereign wealth.
+## 3. UK Statutory Hardware: Existing Legal Triggers
+
+`NUPA-UK` activates through four pre-existing statutory pathways—requiring **zero primary legislation**:
+
+### Pathway A: Crown Estate Commercial Ground Leasing (`Crown Estate Act 1961`, as amended 2025)
+* **Statutory Authority:** Under **Section 3(2) of the Crown Estate Act 1961**, the Crown Estate Commissioners possess explicit statutory authority to grant commercial leases of land (or rights over land, including foreshore and industrial estates) for terms up to **100 years**—accommodating `Form NUPA-01` 99-year ground leases without statutory modification.
+* **Non-Cash Infrastructure Valuation ("Best Consideration"):** Under **Section 3(1) and Section 3(4)**, when determining whether a disposition secures "best consideration in money or money's worth," the Commissioners are legally permitted to count **works or capital improvements executed on the land at zero cost to the Crown Estate** (e.g., brownfield remediation, off-grid renewable microgrids, and utility interconnects) and to enforce restrictive covenants via an explicit **right of re-entry**.
+* **Regional Alignment:** Under the **Crown Estate Act 2025**, dedicated Commissioners hold specific statutory responsibilities across England, Wales, and Northern Ireland, enabling coordinated regional hub deployment.
+
+### Pathway B: Local Authority & Combined Authority Land Activation (`Local Government Act 1972`, Section 123)
+* **Statutory Authority:** Under **Section 123(1) of the Local Government Act 1972**, principal local authorities (and Mayoral Combined Authorities) hold broad power to dispose of or lease surplus land.
+* **Undervalue Consent Mechanism:** Under the **General Disposal Consent (England) 2003** (and parallel Welsh/Scottish general consents), local authorities may grant long commercial leases at an **undervalue of up to £2,000,000** without requiring Secretary of State sign-off, provided the disposal promotes the **economic, social, or environmental wellbeing** of the area. For larger multi-parcel hubs exceeding the £2,000,000 threshold, the authority submits a quantified wellbeing and zero-taxpayer-cost business case under **Section 123(2)** (structured in compliance with the **Subsidy Control Act 2022** via open, non-discriminatory corporate qualification criteria).
+
+### Pathway C: The Community Land Trust Container (`Housing and Regeneration Act 2008`, Section 79)
+* **Statutory Asset Lock:** Under **Section 79 of the Housing and Regeneration Act 2008**, a UK **Community Land Trust (CLT)** is a statutory corporate body established to hold land and assets for the permanent benefit of a defined local community, protected by an irrevocable **Statutory Asset Lock** (enforceable via the Financial Conduct Authority for Community Benefit Societies or the CIC Regulator for Community Interest Companies).
+* **Structural Role:** The Section 79 CLT acts as the local ground-lease counterparty and custodian of the community dividend stream, ensuring hub land can never be privatized, flipped onto speculative markets, or stripped of its labor covenants.
+
+### Pathway D: Scottish Devolved Land Reform Pathway
+* **Statutory Authority:** In Scotland, `NUPA-UK` interfaces directly with the **Land Reform (Scotland) Act 2003** (Part 2 Community Right to Buy) and the **Community Empowerment (Scotland) Act 2015** (Part 3A Community Right to Buy Abandoned, Neglected, or Detrimental Land & Part 5 Asset Transfer Requests), enabling Scottish community bodies to acquire or lease idle public/industrial acreage for NUPA hub activation.
 
 ---
 
-### III. Sovereign Restitution & Legal Foundations
-* **[From Wards to Landlords](https://brandonbedard.substack.com)** — Transitioning Tribal Nations from federal wardship into sovereign commercial landlords using 28 U.S.C. § 1505 (The Indian Tucker Act).
-* **[Reparations 2.0](https://brandonbedard.substack.com)** — Settling the 1865 Possessory Warrant default as an unliquidated commercial property tort under probate law, avoiding 14th Amendment judicial traps.
+## 4. Target Dormant Land Base ("Dead Capital" Inventory)
+
+`NUPA-UK` explicitly excludes National Parks, Areas of Outstanding Natural Beauty (National Landscapes), Ancient Woodlands, and protected Green Belt ecosystems. Instead, it targets **previously disturbed, underutilized "dead capital"** adjacent to National Grid transmission nodes, offshore wind landfalls, and rail/port freight corridors:
+
+1. **Former Ministry of Defence (MoD) Estates:** Decommissioned airfields, munitions depots, and surplus Defence Infrastructure Organisation (DIO) sites.
+2. **Post-Industrial & Coalfield Regeneration Corridors:** Derelict heavy-industrial sites across Northern England, the Midlands, South Wales, and the Scottish Central Belt.
+3. **Crown Foreshore & Estuary Logistics Zones:** Coastal and port-adjacent parcels suited for offshore-wind-powered data centers, green hydrogen/electrolysis, and cold-chain import/export processing.
+4. **Surplus Local Authority & Rail/Utility Brownfield:** Stalled regeneration land held on council balance sheets as an unbudgeted maintenance liability.
 
 ---
 
-### IV. International Adaptations & Geopolitical Arbitrage
-* **[The Software Update Nigeria Actually Needs (Part I)](https://brandonbedard.substack.com)** — Adapting NUPA to Nigeria (NUPA-NG) under the Land Use Act of 1978 and the 50/30/20 Sovereign Adaptive Waterfall.
-* **[The Software Update Nigeria Actually Needs (Part II)](https://brandonbedard.substack.com)** — Reversing "Japa" (brain drain) by coupling captive renewable power with hyperscale digital infrastructure.
-* **[The Geopolitical Leapfrog](https://brandonbedard.substack.com)** — How foreign adoption creates a capital flight crisis that forces domestic U.S. implementation.
-* **[Porting NUPA Globally](https://brandonbedard.substack.com)** — Demonstrating the polymorphic, jurisdiction-agnostic nature of the framework across divergent legal architectures.
-* **[The Liberian Leap](https://brandonbedard.substack.com)** — Applying the core engine to Liberia (NUPA-LR) via the Land Rights Act of 2018.
-* **[The Sovereign Operating System](https://brandonbedard.substack.com)** — Evaluating NUPA-IR as a structural, decentralized sanctions-bypass blueprint.
-* **[The Tensegrity Fusion](https://brandonbedard.substack.com)** — Integrating NUPA's physical real estate and power hardware with the mathematical principles of the *Peace Equation*.
-* **[Pax Astra: The End of the Empire](https://brandonbedard.substack.com)** — A stress-test thought experiment deploying NUPA’s economic mechanics into a high-stakes fictional sandbox (Star Wars).
+## 5. Turnkey UK Activation Sequence (£0.00 Public Cost)
+
+1. **Step 1 — Custodial Opt-In (`UK-MOU-01`):**  
+   A participating Local Authority, Mayoral Combined Authority, Crown Estate regional portfolio, or Section 79 Community Land Trust executes a binding **Memorandum of Custodial Understanding (`UK-MOU-01`)**, designating an initial dormant parcel (e.g., 500 to 4,000 hectares) for commercial activation. Cost to the public authority: **£0.00**.
+2. **Step 2 — Tier-1 Legal Notice & Corporate Escrow Ignition:**  
+   A designated, bonded UK Magic Circle / Tier-1 commercial law firm issues a formal **Notice of Strategic Opportunity** to qualifying renewable energy, data, logistics, and manufacturing operators. Participating corporations wire standardized reservation deposits into a **UK Neutral Administration Escrow** account (regulated under FCA client-money / escrow rules).
+3. **Step 3 — Zero-Taxpayer Site Remediation & Grid Engineering:**  
+   Escrow funds pay 100% of geospatial boundary surveys, environmental/brownfield remediation, planning applications, and on-site solar/battery microgrid engineering at **£0.00 cost to taxpayers**. If statutory lease registration is not completed within 24 months, corporate deposits remain **100% refundable**, placing 100% of early-stage execution risk on private corporate balance sheets.
+4. **Step 4 — Execution of 99-Year `Form NUPA-01` Leases & HM Land Registry Filing:**  
+   Upon site certification, the CLT/Custodial Authority executes 99-year commercial ground leases embedding the **70% overhead discount**, the **95% human labor firewall**, and the **300% rent-spike penalty**.
 
 ---
 
-### V. First-Principles Reality & Catalysts
-* **[When the System Can't Even Feed You](https://brandonbedard.substack.com)** — The visceral breakdown of administrative system collapse, written from direct survival experience.
-* **[The Hunger Trap](https://brandonbedard.substack.com)** — Why policy designed from positions of comfortable institutional theory fails, and why architectural necessity must govern economic survival.
+## 6. Localized Revenue Architecture: The 50/30/20 Waterfall & HM Treasury Surge
+
+`NUPA-UK` separates **land-rent sovereignty** (retained locally and regionally) from **transactional tax velocity** (captured nationally by HM Treasury):
+
+### A. Subnational Ground-Rent Waterfall (`50 / 30 / 20`)
+All incoming commercial ground rents flow automatically through the Neutral Administration Escrow across three hard-coded channels:
+* **50% Sovereign / Regional Public Royalty:** Paid directly to the custodial public body (Crown Estate revenue account, Mayoral Combined Authority regional investment fund, or Local Council treasury), replacing central-government grant dependency with permanent, non-debt commercial yield.
+* **30% Local Host Community Trust Dividend:** Paid into the **Section 79 CLT Asset-Locked Trust** to fund local household energy-bill rebates, community healthcare/primary infrastructure, and direct resident dividends within the host postcode corridor.
+* **20% Recursive Hub Reinvestment Fund:** Ring-fenced on-site to maintain and expand off-grid renewable power, dark fiber, paved logistics arteries, and accredited technical trade academies.
+
+### B. HM Treasury Multi-Stream Tax Surge ("Volume, Not Rent")
+While HM Treasury collects **£0.00 in direct ground rent**, the exponential industrial and payroll velocity inside `NUPA-UK` hubs generates recurring national fiscal inflows across six streams:
+1. **Value Added Tax (VAT — 20%):** Captured on wholesale supply chains, commercial equipment, and regional consumer spending.
+2. **Corporation Tax (25% main rate):** Levied on high-margin industrial tenants benefiting from the 70% land and energy overhead discount.
+3. **Income Tax (PAYE) & Employer/Employee National Insurance:** Generated by a dense, legally protected **95% human workforce** earning high-wage industrial salaries.
+4. **Stamp Duty Land Tax (SDLT):** Realized upon registration of high-value 99-year commercial ground leases and corporate facility transfers.
+5. **Business Rates (Non-Domestic Rates):** Expanding local and national rateable value from newly commissioned factories, data centers, and energy assets.
+6. **Capital Gains Tax (CGT):** Captured on long-term appreciation of hub-adjacent commercial and residential real estate.
 
 ---
 
-## Contact the Architect
+## 7. Compliance Guardrails (What `NUPA-UK` Explicitly Prohibits)
 
-Brandon Anthony Bedard  
-+1 928-331-3663  
-
-**Emails**:  
-- bedard.brandon928@gmail.com  
-- bedard.brandon928@proton.me
-
-All core documents, templates, and the full Auditor’s Log are open for review and audit.
-
-### Media & Further Reading  
-
-**Full Overview Video**  
-https://youtu.be/RE560yVFb0I?si=UlVPkmCkrsg24Dzj  
-
-**Strongest Short Video**  
-https://youtu.be/DtmCMPN0KZQ?si=cGnPvUu89gb13cjV
-
-**Global Potential Video**  
-https://youtu.be/1l34dNVbmgU?si=k6EGxGjx-sxyfQdl
-
-**NUPA-NG**  
-[The National Unity and Prosperity Accord - Nigeria Adaptive Framework](https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/tree/NUPA-NG)
-
-**NUPA-LR**  
-[The National Unity and Prosperity Accord - Liberia Adaptive Framework](https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/tree/NUPA-LR)
-
-**Pastebin Home**  
-[Full Core NUPA Stack - 22-page memorandum](https://pastebin.com/NVunnnP4)
-
-**Substack Home**  
-https://brandonbedard.substack.com/  
-
-**SSRN Preprint (Abstract ID: 7712438)**  
-[Operational Mechanics versus Predictive Projections: A Structural Breakdown of the National Unity and Prosperity Accord (NUPA)](https://ssrn.com/abstract=7712438)
-
-**Department of the Interior/Bureau of Land Management Public Land Use Data**  
-[Full dataset source](https://gbp-blm-egis.hub.arcgis.com/)
-
-**Worldometer Real-time Global Statistics**  
-https://www.worldometers.info/
-
-**Population Around A Point**  
-https://www.tomforth.co.uk/circlepopulations/
-
-**SWOT Provided By**  
-[Rxan Smith - Author of *Uncomfortable*](https://substack.com/@rxansmith?utm_source=share&utm_medium=android&r=7qos2e)
-
-### How to Cite
-Bedard, B. A. (2026). *National Unity and Prosperity Accord (NUPA)*. GitHub Repository. https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/blob/main/CITATION.cff
-
-Bedard, B. A. (2026). *Operational Mechanics versus Predictive Projections: A Structural Breakdown of the National Unity and Prosperity Accord (NUPA)*. SSRN Electronic Journal, Abstract ID 7712438. https://ssrn.com/abstract=7712438
-
+* **No Extralegal Clubs or Pseudo-Trusts:** `NUPA-UK` never operates through foreign-registered Private Membership Associations (PMAs), sovereign-citizen constructs, or unrecorded side agreements. Every lease, escrow account, and CLT charter is fully enforceable in the High Court of England and Wales (or Court of Session in Scotland).
+* **No Green Belt or Agricultural Displacement:** Prime Grade 1–3a farmland and statutory conservation areas are strictly excluded from hub siting.
+* **No Sovereign Debt Issuance:** Neither the CLT nor the custodial authority borrows capital or issues municipal/sovereign bonds to ignite a hub; 100% of startup liquidity originates from private corporate escrow deposits.
