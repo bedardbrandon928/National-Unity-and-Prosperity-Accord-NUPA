@@ -1,5 +1,9 @@
 # NUPA-UK: United Kingdom Statutory Hardware & Architecture Specification (2026)
 
+---
+⚠️ REPOSITORY CURRENTLY UNDER CONSTRUCTION ⚠️
+---
+
 **Protocol:** National Unity and Prosperity Accord — United Kingdom Adaptation (`NUPA-UK`)  
 **Document Type:** Jurisdictional Statutory Hardware & Execution Specification  
 **Classification:** Open-Source Economic Operating System (`Polymorphic Universal Protocol`)  
