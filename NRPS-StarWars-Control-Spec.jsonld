@@ -2,7 +2,7 @@
   "@context": "https://schema.org/",
   "@type": ["SoftwareApplication", "GovernmentService"],
   "name": "New Republic Prosperity System (NRPS)",
-  "identifier": "NRPS-1ABY-HYBRID-V1.4-IGBC-LOCKED",
+  "identifier": "NRPS-5ABY-HYBRID-V1.4-IGBC-LOCKED",
   "applicationCategory": "Decentralized Economic Operating System",
   "operatingSystem": "Universal Contractual Protocol",
   "description": "A self-executing economic and informational framework utilizing Sovereign Equity Swaps and atomic land-use leases. It integrates Force users as high-yield specialized assets, enforces Sentient-in-the-Loop policies, and creates productive friction for systemic stability.",
@@ -67,7 +67,7 @@
       }
     ],
     "mechanism": "Adversarial Mutual Monitoring",
-    "description": "Jedi and Sith distrust each other, creating 24/7 natural oversight that prevents rule circumvention while remaining economically aligned.",
+    "mechanismDescription": "Jedi and Sith distrust each other, creating 24/7 natural oversight that prevents rule circumvention while remaining economically aligned.",
     "stabilityMechanisms": [
       {
         "name": "Persona Non Grata Protocol",
@@ -135,6 +135,19 @@
     "sovereignShare": "70% (Sovereign Stability Fee)",
     "communityEndowment": "10% (Passive Household Equity Dividend)",
     "industrialRecursiveFund": "20% (Infrastructure CAPEX, Holonet Maintenance, and Defense Readiness)"
+  },
+  "centralGovernmentTaxation": {
+    "@type": "Policy",
+    "name": "Ground-Rent Carveout with Standard Fiscal Taxation",
+    "description": "The central governing authority collects zero ground rent from atomic land-use leases, but retains standard taxation rights over commercial revenue, payroll, sales/excise, and sovereign/entity income generated within NRPS hubs.",
+    "groundRentCapture": "0% to Central Treasury (100% governed by the 70/10/20 hub waterfall)",
+    "permittedCentralTaxes": [
+      "Commercial and corporate operating taxes",
+      "Payroll and labor-related levies",
+      "Sales, tariffs, and transit/excise taxes",
+      "Applicable income taxes on distributions and wages"
+    ],
+    "fiscalSeparationRule": "Central tax rates apply uniformly according to statutory law and cannot be replaced by or converted into ground-rent extraction, nor can central tax audits seize the 10% Community Endowment."
   },
   "resilienceNotes": {
     "muunForceResilience": "Muun IGBC personnel exhibit strong resistance to Force-based mental manipulation.",
