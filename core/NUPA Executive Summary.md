@@ -67,5 +67,5 @@ The complete framework, including voluntary Sovereign Opt-In templates (MOSU & I
 https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Accord-NUPA
 
 Brandon Anthony Bedard  
-Policy Architect, NUPA Framework  
+Framework Architect, National Unity and Prosperity Accord
 Kingman, Arizona
