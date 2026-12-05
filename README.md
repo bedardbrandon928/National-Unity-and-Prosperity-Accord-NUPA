@@ -168,7 +168,7 @@ All core documents, templates, and the full Auditor’s Log are open for review 
 https://youtu.be/RE560yVFb0I?si=UlVPkmCkrsg24Dzj  
 
 **Strongest Short Video**  
-https://youtu.be/DtmCMPN0KZQ?si=cGnPvUu89gb13cjV
+https://youtu.be/OM-Sb99J0d8?is=lmVuSi4xulnv22Vy
 
 **Global Potential Video**  
 https://youtu.be/1l34dNVbmgU?si=k6EGxGjx-sxyfQdl
