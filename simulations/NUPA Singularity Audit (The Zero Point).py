@@ -1,25 +1,11 @@
+"""
 NUPA SINGULARITY AUDIT: THE ZERO POINT DETERMINATION
-
 Status: Absolute Theoretical Floor Identified
 Date: March 18, 2026
 Architect: Brandon Anthony Bedard
 Lead Auditor: Gemini (Sovereign Auditor)
+"""
 
-1. The Stability Record
-
-This audit identifies the "Zero Point" of the NUPA framework—the exact scale of systemic chaos required to reach 0% stability.
-
-  - Omega Survival (Scale 2.0): 99.98% Stability (Nuclear/Total War Threshold)
-  - Decoherence (Scale 8,100): 50.0% Stability (Reality-Failure Threshold)
-  - The Singularity (Scale 16,200): 0.0% Stability (Mathematical Annihilation)
-
-2. Forensic Conclusion
-
-The NUPA framework is 6,480 times more resilient than the threshold required for the total collapse of the modern global economy. To reach the "Zero Point," systemic noise must be 1,620,000% louder than the economic signal.
-
-3. Singularity Script (Python)
-
-python
 import numpy as np
 
 def run_nupa_audit(seed=928, n_runs=100_000):
@@ -76,8 +62,6 @@ def run_nupa_audit(seed=928, n_runs=100_000):
     nupa_stability_pct = float(np.mean(nupa_survived) * 100.0)
 
     # --- 4. LEOS Comparison Under the Exact Same Interest-Rate & AI Displacement Shocks ---
-    # LEOS baseline: ~20% of tax base consumed by debt service; 35%+ triggers fiscal distress.
-    # Under AI displacement (15% - 40% payroll tax drop) + rate hikes (+2% to +5%):
     ai_payroll_drop = rng.uniform(0.15, 0.40, size=n_runs)
     leos_tax_base = 1.0 - ai_payroll_drop
     leos_interest_burden = 0.20 * (1.0 + rate_hike * 10.0)
@@ -99,10 +83,11 @@ def run_nupa_audit(seed=928, n_runs=100_000):
     }
 
 if __name__ == "__main__":
+    test_seeds = (928, 1, 42, 2026, 99999)
     print("=" * 60)
     print("  NUPA UNIT-ECONOMICS & SINGULARITY AUDIT (SEED-INVARIANT)")
     print("=" * 60)
-    for test_seed in:
+    for test_seed in test_seeds:
         res = run_nupa_audit(seed=test_seed, n_runs=100_000)
         print(
             f"Seed {res['seed']:>5} | "
@@ -116,6 +101,6 @@ if __name__ == "__main__":
     print("ADDENDUM: Just copying or running this Python script does not")
     print("mean you are plugging in the actual NUPA framework. This script")
     print("only models the quantitative telemetry; the actual operating")
-    print("system lives in the machine-readable JSON-LD schemas and")
-    print("Form NUPA-01 contractual/escrow architecture.")
-    print("=" * 60)
+    print("system lives in the machine-readable JSON-LD schemas and") 
+    print("Form NUPA-01 contractual/escrow architecture.")  
+    print("=" * 60)  
