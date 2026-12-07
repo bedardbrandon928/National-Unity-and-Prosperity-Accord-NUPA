@@ -118,4 +118,4 @@ if __name__ == "__main__":
     print("only models the quantitative telemetry; the actual operating")
     print("system lives in the machine-readable JSON-LD schemas and")
     print("Form NUPA-01 contractual/escrow architecture.")
-    print(
+    print("=" * 60)
