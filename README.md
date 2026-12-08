@@ -100,7 +100,14 @@ Run your own models against the schemas, and compare your outputs against the co
 
 ---
 
-# The NUPA Architecture: Complete Publication Index
+# **Note on Multi-Model Telemetry:**  
+
+No single AI model's output is treated as the sole authoritative figure; the survival rates reported across these documents (**98.5%–99.9999999%**) represent a multi-model ensemble range generated under independent assumptions, run volumes (10k to 100M+ runs), and guardrails to prevent single-model bias.  
+
+---
+
+# The NUPA Architecture: Complete Publication Index  
+
 ### By Brandon Anthony Bedard (`brandonbedard.substack.com`)
 
 An open-source, polymorphic economic operating system designed to discharge sovereign debt, secure human labor against algorithmic displacement, and settle historical restitution—at **$0.00 taxpayer cost**.
