@@ -133,4 +133,12 @@ By starting at $15k and compounding at 20%, we aren't "overcharging"—we are si
 
 Because 20% of every dollar collected is contractually required to flow back into the infrastructure that makes the hub more valuable. The rent increase is funded by the hub itself. The tenant's profit margin grows in parallel because the infrastructure they're operating on improves every year. The licensors gets a larger cut every year because the underlying asset is being continuously upgraded — at zero cost to the government.
 
+## Post-Year 10 Trajectory (Years 11–20+)
+The table above models the initial 10-year Ignition Window of a 99-year ground lease structure. Under the Aggressive Ignition model (40% Beneficiary Dividend after the 1% Framework Usage Fee across 15 million households), household distributions scale from **$`792/month** (`$9,504/year) in Year 1 to **$`5,729/month** (`$68,746/year) in Year 10 ($`108,500.71/acre).
+
+As hubs mature past Year 10, continued lease appreciation crosses the **`$16,000/month** per-household threshold referenced in *The AI Labor Firewall* and SSRN Paper 7712438:
+* **At 20% continued annual compounding:** Crosses $`16,000/month in **Year 16** (~`$17,107/month per household).
+* **At moderated ~11% annual post-ignition growth:** Crosses $`16,000/month in **Year 20** (~`$16,267/month per household).
+
+
 **NUPA IS LOGICALLY IMMORTAL.**
