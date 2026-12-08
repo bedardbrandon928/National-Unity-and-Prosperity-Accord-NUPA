@@ -2,157 +2,201 @@
   "@context": "https://schema.org",
   "@type": ["SoftwareApplication", "GovernmentService", "AuthorizationObject"],
   "name": "National Unity and Prosperity Accord (NUPA)",
+  "identifier": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Accord-NUPA",
   "applicationCategory": "Economic Operating System",
   "operatingSystem": "Private-Sector Contractual Framework",
-  "description": "A universal polymorphic private-sector architectural operating system of functions (not legislation) designed to solve seven interlocking crises at zero taxpayer cost. NUPA operates as a finished, ready-to-implement economic engine that discharges the $40T+ federal debt through voluntary BLM land licensing and restores Tribal economic sovereignty through a decentralized fiduciary model.",
-  "about": {
-    "@type": "Thing",
-    "name": "NUPA Technical Stack",
-    "description": "A functional framework governed by Contract & IP Law. Utilizes a recursive 40/40/20 reinvestment engine, Variable Quad-Partite Vetting (VQPV), and a self-dissolving non-federal agency (NUPALTA). All participation is strictly voluntary (Tribal MOSU/ISC opt-in)."
-  },
-  "keywords": [
-    "Private Economic Operating System", "Economic OS", "Functional Framework", 
-    "Non-Legislative Solution", "Contractual Governance", "NUPALTA", 
-    "Fixed Cost Arbitrage", "AI Job Firewall", "Tribal Sovereignty", 
-    "Sovereign Key", "40/40/20 Waterfall", "Zero Taxpayer Cost"
-  ],
+  "dateCreated": "2025-11-18",
+  "dateModified": "2026-12-08",
   "author": {
     "@type": "Person",
     "name": "Brandon Anthony Bedard",
     "url": "https://brandonbedard.substack.com"
   },
+  "description": "A universal polymorphic private-sector architectural operating system of functions (not legislation) designed to discharge the $40T+ federal debt at $0.00 taxpayer cost, protect human labor from AI displacement via Fixed Cost Arbitrage, restore Tribal economic sovereignty via 28 U.S.C. § 1505, and settle the 1865 Lineage Tort through private contract and probate law.",
+  "about": {
+    "@type": "Thing",
+    "name": "NUPA Technical Stack",
+    "description": "A functional framework governed by Contract, Property, and IP Law. Utilizes 8,000-acre Atomic Unit Community Land Trusts, a deterministic 40/40/20 Sovereign Adaptive Waterfall, Variable Quad-Partite Vetting (VQPV) boards, Optional Pillar IV Women's Health protections, and a self-dissolving non-federal facilitator agency (NUPALTA). All Tribal and corporate participation is strictly voluntary."
+  },
+  "keywords": [
+    "National Unity and Prosperity Accord",
+    "NUPA",
+    "Economic Operating System",
+    "Policy as Code",
+    "Fixed Cost Arbitrage",
+    "AI Job Firewall",
+    "95% Human Labor Mandate",
+    "40/40/20 Waterfall",
+    "Atomic Unit Mandate",
+    "8000 Acre Hub",
+    "Variable Quad-Partite Vetting",
+    "VQPV",
+    "Tribal Sovereignty",
+    "Sovereign Key",
+    "28 U.S.C. 1505",
+    "MOSU",
+    "ISC",
+    "NUPALTA",
+    "VAP Phase 2",
+    "1865 Lineage Tort",
+    "Optional Pillar IV",
+    "Reproductive Sovereignty",
+    "Human Sanctuary",
+    "Zero Taxpayer Cost"
+  ],
+  "spatialCoverage": "United States BLM land: 10% licensed footprint (24M–24.5M non-contiguous acres across 3,000 hubs) and 90% permanent Public Preservation Guarantee (220.5M acres).",
   "offers": {
     "@type": "Offer",
-    "description": "Zero-cost licensing of dormant federal assets to trigger a perpetual wealth engine and national debt discharge.",
+    "description": "99-year bankable commercial ground leases (Form NUPA-01) at a 70% Sovereign Rate discount ($15,000/acre/year baseline) conditional on maintaining a 95% human workforce.",
     "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut"
   },
   "cltFormationLogic": {
     "@type": "ControlAction",
     "name": "Deterministic Vesting Handshake",
-    "description": "System activation occurs when the Sovereign Host (Tribe) executes the MOSU/ISC 'Sovereign Key,' vesting land into the CLT's fiduciary control."
+    "description": "System activation occurs when a Sovereign Tribal Nation executes a voluntary Memorandum of Sovereign Understanding (MOSU) or Interjurisdictional Sovereignty Compact (ISC) under 28 U.S.C. § 1505, vesting licensed federal BLM acreage into a standalone Fifth Amendment-protected Community Land Trust (CLT) upon one-time Congressional FASL authorization."
   },
-  "dateCreated": "2025-11-18",
-  "dateModified": "2026-07-15",
-  "keywords": [
-    "post scarcity", "AI job protection", "Fixed Cost Arbitrage", "Freedmen reparations", "Tribal sovereignty", "NUPALTA", "VAP Phase 2", "Forensic Lineage Verification", "Variable Quad Partite Vetting", "VQPV", "VQPV Governance", "non federal agency", "private census program", "trust deficit bridge", "zero taxpayer cost", "radical alignment of interests", "Kardashev scale", "New World Order dissolution", "U.S. soft power restoration", "Sovereign Opt In", "MOSU", "ISC", "absolute veto", "Atomic Unit Mandate", "Community Land Trusts", "Pax NUPA", "voluntary opt in", "antifragile contract core", "pre enactment awareness saturation", "Tucker Act deterrence", "Success Contagion moat", "automation", "future of work", "ai policy", "labor economics", "economic model", "blm land", "stop ai job loss", "robots taking jobs", "ai unemployment", "ai takeover prevention", "robots unemployment", "ai job loss", "robots took our jobs", "ai job firewall", "reparations", "1865 Debt", "Native American Nation", "Bureau of Land Management", "Community Land Trust"
+  "atomicUnitSpecification": {
+    "hubAcreage": 8000,
+    "blockSizeAcres": 100,
+    "blocksPerHub": 80,
+    "activationRule": "Binary atomic unit: requires 100% block allocation (all 80 blocks / 8,000 acres), off-grid renewable microgrid, hyperscale data center, and logistics anchor layers, plus 5,000 verified beneficiary cohort to activate.",
+    "beneficiaryHouseholdCap": 5000,
+    "sequentialRollover": "Once a CLT reaches 5,000 verified beneficiary households (Saturation Guardrail), newly verified descendants roll over to the next sequential CLT hub.",
+    "segmentedLiability": "Each 8,000-acre hub operates as an independent fiduciary estate with dedicated bonding; an administrative dispute or breach in one hub does not destabilize adjacent hubs.",
+    "conservationRatio": "10% activated industrial footprint / 90% permanent conservation easement."
+  },
+  "phase1Bootstrap": {
+    "agreementId": "NUPA-PRIVATE-CAPITAL-001",
+    "taxpayerCostUSD": 0.00,
+    "depositPer100AcreBlockUSD": 25000,
+    "capitalPerHubAt100PctUSD": 2000000,
+    "allocation": {
+      "nupaltaAndVapSetup": "95%",
+      "legalFacilitation": "5%",
+      "architectFee": "0% (100% deferred until Phase 2 commercial ground lease execution)"
+    },
+    "refundability": "100% of deposit principal refunded to corporate depositors if enabling FASL authorization is not secured within 24 months."
+  },
+  "unitEconomics": {
+    "leaseTermYears": 99,
+    "baseGroundRentPerAcreUSD": 15000,
+    "sovereignDiscountPercent": 70,
+    "grossRentAt100PctOccupancyUSD": 120000000,
+    "frameworkUsageFeePercent": 1.0,
+    "frameworkUsageFeeWaterfall": {
+      "phase2IgnitionPreSunset": {
+        "nupaltaAdmin": "40%",
+        "vapAndSkills": "35%",
+        "architectIPFee": "20% ($240,000/yr per hub at 100% occupancy)",
+        "legalRetainer": "5%"
+      },
+      "phase2MaturationPostSunset": {
+        "maintenance": "2%",
+        "legacyAdministrator": "3%",
+        "architectIPReversion": "90%",
+        "permanentLegalRetainer": "5%"
+      }
+    },
+    "sovereignAdaptiveWaterfall": {
+      "tribalSovereignRoyalty": "40% of net distributable rent (direct to Tribal Treasury, bypassing BIA/federal pooling)",
+      "beneficiaryLineageDividend": "40% of net distributable rent (direct to 5,000 verified 1865 lineage households under probate law)",
+      "recursiveReinvestmentSLA": "20% of net distributable rent (ring-fenced on-site for Tier-4 microgrid, fiber, roads, and Knowledge Mastery modules)"
+    },
+    "hubFixedObligationsUSD": {
+      "annualSitePrepDebtService": 1595291.74,
+      "annualHubAdminOpEx": 2500000.00,
+      "totalAnnualObligations": 4095291.74
+    }
+  },
+  "laborFirewall": {
+    "humanWorkforceFloorPercent": 95,
+    "computationalThresholdTest": "Human role must be retained if annual human cost is within 10% of annualized automation CapEx/OpEx.",
+    "shadowAIAudit": "Real-time monitoring of compute-to-payroll ratios and software deployment logs.",
+    "cureWindowDays": 10,
+    "uncuredBreachConsequence": "Automatic 300% rent spike penalty (4x total rent, clawing back the 70% Sovereign Rate discount) or lease forfeiture and replacement at 1x."
+  },
+  "governanceStructure": {
+    "@type": "ItemList",
+    "name": "Variable Quad-Partite Vetting (VQPV) Board",
+    "description": "Localized four-seat management board governing each 8,000-acre hub.",
+    "itemListElement": [
+      {
+        "seat": 1,
+        "role": "Tribal Representative",
+        "authority": "Sovereign Seniority and absolute, unassailable veto power over all commercial leases and tenants, exercised with or without reason."
+      },
+      {
+        "seat": 2,
+        "role": "Beneficiary Representative",
+        "authority": "Protects the 40% Beneficiary Lineage Dividend and community equity interests."
+      },
+      {
+        "seat": 3,
+        "role": "Local Government Official",
+        "authority": "Regulatory liaison for EPA, OSHA, and local safety compliance; holds red-flag advisory authority with no veto."
+      },
+      {
+        "seat": 4,
+        "role": "Bonded Fiduciary Expert",
+        "authority": "Manages neutral administration escrow accounts, 40/40/20 disbursements, public ledger reporting, and VAP privacy firewalls."
+      }
+    ],
+    "agencySunset": "NUPALTA (National Unity and Prosperity Land Trust Authority) dissolves automatically upon seating of all VQPV boards, leaving one Legacy Administrator as a narrow tie-breaker.",
+    "indivisibilityMandate": "Any external administrative attempt to alter the waterfall, bypass VQPV, or divert funds triggers a 10-day resolution window followed by Automatic Protective Dissolution and Liability Inversion (State-Induced Market Failure).",
+    "parasiteShield": "Non-delegable Architect Limited Veto disqualifying BlackRock, Vanguard, State Street, and algorithmic dependency-class platforms unless cleared by a System Integrity Audit."
+  },
+  "humanSanctuaryProtections": {
+    "optionalPillarIVWomensHealth": {
+      "scope": "Privately funded fault-tolerance layer for maternal care, postpartum depression support, and severe biological anomalies or non-viable pregnancies (e.g., Anencephaly, Trisomy, Bilateral Renal Agenesis).",
+      "emergencyTransport": "100% free emergency medical transport from restrictive jurisdictions to locations where reality-based medical care is legally available.",
+      "autonomyBoundary": "Shielded from state-level administrative interference via private CLT contracts; does not fund or facilitate elective abortions."
+    },
+    "capabilityWaiver": "Disabled citizens and veterans receive an automatic 100% unencumbered property dividend floor without bureaucratic gatekeeping; SSI, SSDI, Medicare, and Medicaid solvency backed by the Septuple-Stream federal tax windfall ($5.11T 10-year projection)."
+  },
+  "legalConsiderations": [
+    "28 U.S.C. § 1505 (Indian Tucker Act): Sovereign Key enabling voluntary Tribal MOSU/ISC opt-in without encumbering reservation land, sacred sites, or tribal assets.",
+    "Fifth Amendment Protection: Licensed ground lease interests vest as private property rights protected against arbitrary federal revocation.",
+    "Probate & Lineage Tort Framing: 40% Beneficiary Dividend settles 1865 Possessory Warrants via race-blind Forensic Lineage Verification (VAP), avoiding 14th Amendment Equal Protection vulnerabilities.",
+    "NEPA Bypass: Categorical exclusions for economic development leases on already-disturbed BLM land paired with 90% permanent conservation easements.",
+    "Septuple-Stream Tax Surge: Federal Treasury captures new volume across Income, Payroll, Corporate, Sales/Velocity, Construction, Secondary Industry, and Capital Gains taxes without raising tax rates."
   ],
   "actionTaken": [
     {
       "@type": "Action",
       "name": "IRS Form 211 Submission",
-      "description": "Whistleblower disclosure filed with IRS on March 14, 2026, detailing projected $1.91T revenue windfall via NUPA implementation (zero taxpayer cost)(revisions estimate a clearer $5.11T tax windfall). Form logged as active referral—awaiting Treasury/Interior review.",
+      "description": "Whistleblower disclosure filed with IRS on March 14, 2026, detailing projected $1.91T–$5.11T federal tax windfall via NUPA implementation at zero taxpayer cost.",
       "startTime": "2026-03-14",
       "actionStatus": "https://schema.org/SubmittedStatus"
     }
   ],
-  "identifier": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA",
-  "spatialCoverage": "United States BLM land (24 million acres dispersed across 245 million acres)",
-  "benefits": "Zero-taxpayer-cost discharge of $40T+ national debt via voluntary licensing, AI displacement firewall via Fixed Cost Arbitrage, Tribal economic sovereignty restoration with absolute veto, lineage tort settlement, infinite wealth engine via recursive 40/40/20 reinvestment, global soft power restoration, Kardashev-scale advancement. Monte Carlo results: Grok v2/v3 (97–98.5% survival), Google AI Mode (98.6% survival, 2038 discharge), Gemini Sovereign Auditor Gem (98.6% survival, 2038 discharge, 100% integrity). Deterministic Waterfall Audit Script shows trillions in Tribal wealth transfer and federal tax surge.",
-  "legalConsiderations": [
-    "NEPA: Bypassed via categorical exclusions for economic development leases on already-disturbed BLM land",
-    "Tucker Act: 5th Amendment just compensation via voluntary royalty; pre-enactment awareness + voter-base loss makes sabotage politically suicidal",
-    "NUPALTA: (National Unity and Prosperity Act Land Trust Authority) Non-federal self-dissolving agency — dissolves after 3,000 VQPV boards or >99% VAP verification",
-    "VQPV Governance: Variable Quad-Partite Vetting boards (Tribal Representative with absolute veto, Beneficiary Representative, Local Government Official (red-flag only), Fiduciary Expert). Tribe holds unassailable right to veto any commercial contract with or without reason",
-    "Tribal Opt-In: Strictly voluntary only, full stop. NUPALTA handles Sovereign Opt-Ins (Memorandum of Sovereign Understanding) due to trust deficit. Participants can exit/pause anytime without loss",
-    "Human Labor: Open to every American for employment in hubs — not limited to VAP beneficiaries; Mastery Modules (20% fund) make workforce a Value-Appreciating Asset",
-    "Private Census: Federal government cannot interfere with NUPALTA’s VAP forensic genealogical program",
-    "Land Request: 24 million non-contiguous acres deliberately dispersed across 245 million acres of BLM land (not a single block)",
-    "BLM Control: BLM retains full management role as regulatory liaison on every VQPV board",
-    "Congress Power: Congress retains plenary power through taxation but limited to one-time licensing authorization (FASL protocol)",
-    "Absolute Veto: Tribal Nations hold unassailable right to veto any commercial contract with or without reason",
-    "Fiduciary Scaling: Atomic Unit Mandate (standalone CLT per hub), 5,000-beneficiary cap, anti-monopoly footprint, segmented liability",
-    "Antifragile Core: Voluntary opt-in + contract/IP governance + Tucker Act deterrence + Success Contagion create near-ironclad political moat (Grok v2: 97% survival; v3 at 40% awareness: 98.5%; Google AI Mode: 98.6%; Gemini Sovereign Auditor Gem: 98.6%)",
-    "40/40/20 Waterfall: All corporate lease ground rents per 8000 acre hub are dispersed through a 40/40/20 split; 40% Sovereign Royalty to participating tribe, 40% dispersed amongst 5000 beneficiaries as a private taxable dividend, 20% reinvested back into the hub to maintain the asset and pay the bonded fiduciary, the local official, and for all of the materials necessary for the educational mastery modules for the beneficiary benefits",
-    "Septuple Tax Surge: Once economic activity begins on these activated hubs, taxation can begin to flood the US Treasury from new revenue streams; Income tax, Payroll tax, Construction/Excise tax, Corporate tax, Capital Gains tax, Secondary Industry taxes, Velocity Spend taxes",
-    "The 1% Framework Usage Fee: Performance-contingent royalty Hard-coded in lease agreements. Architect receives no compensation unless wealth is generated. Includes narrow limited veto for predatory entities (BlackRock, Vanguard, State Street, DoorDash/Prop 22 supporters).",
-    "Economic and Social Justification of the Architect's Fee: Fractional exchange for Exponential Tax Surge, Fixed Cost Arbitrage, and Historical Resolution.",
-    "Net Zero Funding: Sovereign Key (Tribal Opt-In) required before leases. Funded via private Corporate Option Fees (Reservation Deposits) in Neutral Escrow. 100% refundable if Act fails.",
-    "Community Land Trusts: (CLT) Private digital beneficiary estate for 5,000 verified descendants. Activated via Tribal Sovereign Opt-In (ISC/MOSU)."
-  ],
-  "cltFormationLogic": {
-    "@type": "ControlAction",
-    "name": "Deterministic Vesting Handshake",
-    "description": "Activation occurs when the Tribe (Sovereign Host) executes an ISC/MOSU which 'vests' federal land into the CLT's fiduciary control."
-  },
   "hasPart": [
-    {
-      "@type": "Organization",
-      "name": "NUPA Community Land Trust (Atomic Unit)",
-      "description": "A private, digital-first fiduciary estate representing the 1865 Possessory Warrant property interests. Each CLT functions as a standalone 'Atomic Unit' managing a specific 8,000-acre hub.",
-      "parentOrganization": {
-        "@type": "GovernmentOrganization",
-        "name": "NUPALTA"
-      },
-      "funder": {
-        "@type": "Organization",
-        "name": "Phase 1 Ignition Escrow (Corporate Option Fees)"
-      },
-      "member": {
-        "@type": "OrganizationRole",
-        "roleName": "Beneficiaries",
-        "description": "5,000 Verified Descendants of the victims of chattel slavery (Forensic Lineage Verification via VAP Phase 2)"
-      },
-      "holdingArchive": {
-        "@type": "ArchiveComponent",
-        "name": "1865 Possessory Warrants",
-        "description": "The foundational property interest vested into the CLT upon Tribal Sovereign Opt-In."
-      },
-      "governance": {
-        "@type": "GovernmentService",
-        "name": "VQPV Board",
-        "description": "Quad-partite oversight consisting of Tribal, Beneficiary, Local, and Fiduciary representatives."
-      }
-    },
     {
       "@type": "CreativeWork",
       "name": "Core NUPA Specification",
-      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/blob/main/core/NUPA_TechnicalStack.md"
-    },
-    {
-      "@type": "CreativeWork",
-      "name": "NUPA Legacy: 10 World-Changing Achievements",
-      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/blob/main/legacy/World%20Changing%20Achievements.md"
+      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Accord-NUPA/blob/main/core/NUPA_TechnicalStack.md"
     },
     {
       "@type": "CreativeWork",
       "name": "MEMORANDUM OF SOVEREIGN UNDERSTANDING (MOSU)",
       "description": "Public-domain Sovereign Opt-In instrument for Tribal Nations.",
-      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/blob/main/governance/MOSU_Sovereign_Opt_In_Template.md"
+      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Accord-NUPA/blob/main/governance/MOSU_Sovereign_Opt_In_Template_2026.md"
     },
     {
       "@type": "CreativeWork",
       "name": "INTERJURISDICTIONAL SOVEREIGNTY COMPACT (ISC)",
       "description": "Public-domain inter-tribal equity compact for land-locked Nations.",
-      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/blob/main/governance/ISC_Interjurisdictional_Compact_Template.md"
+      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Accord-NUPA/blob/main/governance/ISC_Interjurisdictional_Compact_Template_2026.md"
     },
     {
       "@type": "CreativeWork",
-      "name": "Grok v10 Omniverse-Ensemble (10 Million Runs)",
-      "description": "Ultimate validation of the NUPA framework. 99.99999% black swan survival.",
-      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/blob/main/simulations/grok_v10_omniverse_10M_ensemble.py"
-    },
-    {
-      "@type": "CreativeWork",
-      "name": "Grok v100M Super Multiversal Ensemble Simulation Run (March 2026)",
-      "description": "Grok v100M (100 million runs): 99.999999% mean survival (99.999999–100.000000% CI), tails <0.000000001%, 'eternal unbreakable fortress'. Repo is mathematically locked and deployment-ready.",
-      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/blob/main/simulations/grok_v100M_multiversal_ensemble.py"
-    },
-    {
-      "@type": "CreativeWork",
-      "name": "NUPA Waterfall Audit Script (March 2026)",
-      "description": "Deterministic waterfall audit script (Gemini-validated) modeling the 40/40/20 recursive reinvestment.",
-      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/blob/main/simulations/nupa_waterfall_audit_2026.py"
-    },
-    {
-      "@type": "CreativeWork",
-      "name": "NUPA Singularity Audit (The Zero Point)",
-      "description": "Deterministic stress-test identifying the NUPA failure threshold at Scale 16,200 (1.62M% Noise-to-Signal ratio). Confirms Omega Survival (99.98% stability) through Scale 2.0 (Total Global War). Establishes the framework as 6,480x more resilient than the current US economic model. Reality-floor locked.",
-      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Act-NUPA/blob/main/simulations/NUPA%20Singularity%20Audit%20(The%20Zero%20Point).py"
+      "name": "NUPA-Bootstrap.jsonld",
+      "description": "Phase 1 Ignition bootstrapping schema.",
+      "url": "https://github.com/bedardbrandon928/National-Unity-and-Prosperity-Accord-NUPA/blob/main/NUPA-Bootstrap.jsonld"
     }
   ],
   "potentialAction": {
     "@type": "UseAction",
     "name": "Implement NUPA Framework",
-    "description": "Ready for immediate voluntary Sovereign Opt-In by Tribal Nations via NUPALTA and one-time licensing authorization by Congress."
+    "description": "Ready for immediate voluntary Sovereign Opt-In by Tribal Nations via NUPALTA and one-time FASL licensing authorization."
   }
 }
