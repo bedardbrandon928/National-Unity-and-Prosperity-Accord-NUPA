@@ -666,7 +666,7 @@ This account is dedicated to Corporate Option Fees ($25,000.00 USD per block). T
 
 ### ARTICLE 2: THE PRIVATE CAPITAL WATERFALL (PHASE 1 ALLOCATION)
 
-Upon receipt of a Corporate Option Fee, the Agent shall process the disbursement as follows. (Note: The Architect/IP Fee is DEFERRED until asset licensing and lease execution) .  
+Upon FASL authorization, the Agent shall process the disbursement as follows. (Note: The Architect/IP Fee is DEFERRED until asset licensing and lease execution) .  
 
 **BUCKET A: NUPALTA STRUCTURING & VAP PORTAL**  
 
