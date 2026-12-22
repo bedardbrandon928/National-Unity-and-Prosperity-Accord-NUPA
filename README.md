@@ -178,7 +178,9 @@ Once Phase 2 commercial ground leases are active—financed via private developm
 Ring-fenced permanently on-site to protect tenant capital investments over the 99-year lease lifecycle at $0.00 cost to local taxpayers:  
 * **Hard Infrastructure:** Continuous maintenance and upgrades for Tier-4 off-grid solar/wind microgrids, dark fiber, closed-loop water systems, and logistics corridors.  
 * **Workforce Upskilling:** Tuition-free vocational mastery programs (*Three Pillars of Knowledge*) in renewable energy, real estate, and entrepreneurship.  
-* **Local Governance:** Full operating budget for the hub's four-seat **VQPV Oversight Board** (Tribal Representative with sovereign veto, Beneficiary Representative, bonded Fiduciary Expert, and non-veto Local Regulatory Official).  
+* **Local Governance:** Full operating budget for the hub's four-seat **VQPV Oversight Board** (Tribal Representative with sovereign veto, Beneficiary Representative, bonded Fiduciary Expert, and non-veto Local Regulatory Official).
+
+**Fee Transparency:** The **1% Framework Usage Fee** is billed separately on top of base rent—a 1% operating cost in exchange for a **70% discount on land and off-grid power**, leaving 100% of ground rent untouched for the 40/40/20 waterfall.
 
 ---
 
