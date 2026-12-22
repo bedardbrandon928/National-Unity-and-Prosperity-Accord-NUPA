@@ -144,6 +144,63 @@ No single AI model's output is treated as the sole authoritative figure; the sur
 
 ---
 
+## Phase 1 Launch Architecture & Single-Hub Financial Waterfall
+
+NUPA eliminates upfront taxpayer appropriations ($0.00 federal budget score) by using principal-protected corporate **First Right of Refusal (FROR)** reservation deposits to validate demand and trigger Phase 1 operations upon vesting.
+
+### 1. Phase 1 FROR Escrow & Capital Deployment ($2,000,000)  
+Once a Sovereign Tribal Nation executes a **Memorandum of Sovereign Understanding (MOSU)** and Tier-1 legal counsel issues a **Notice of Strategic Opportunity**, prospective anchor tenants wire **$25,000 per 100-acre block** into a segregated, interest-bearing neutral escrow account managed outside the U.S. Treasury.  
+
+* **Total Phase 1 Pool:** 80 blocks (8,000-acre pilot hub) × $25,000 = **$2,000,000** (with oversubscribed corporate demand forming an immediate waitlist backfill).  
+* **100% Principal Protection:** During the 24-month authorization window, the entire **$2,000,000 principal remains frozen and untouched**. If Federal Asset Sovereignty Licensing (**FASL**) is not secured within 24 months, **100% of the deposit principal is refunded** to corporate depositors.  
+* **Post-Vesting Disbursement ("Upon FASL Authorization"):**  
+  * **95% ($1,900,000) — Operational Launch:** Integrates existing Bureau of Land Management (BLM) GIS/survey data, staffs the temporary non-federal facilitator agency (**NUPALTA**), and deploys the **Verification Assistance Program (VAP)** digital portal for 1865 lineage beneficiaries.  
+  * **5% ($100,000) — Legal Infrastructure:** Retains Tier-1 legal counsel to administer neutral escrow accounts and standardize 99-year commercial ground leases (**Form NUPA-01**).  
+  * **0% ($0) — Architect Fee:** Deferred entirely until Phase 2 commercial ground leases execute.  
+
+> **Deployment Pathways (Zero-Risk Default vs. Day-1 Fast-Track):**
+> * **BLM Default:** Activates 10% of dormant federal BLM acreage (locking 90% in permanent conservation) so Sovereign Tribal Nations enter at **$0.00 reservation land or treasury risk**.
+> * **Optional Day-1 Tribal Trust Pilot:** A host Tribe may optionally launch an immediate proof-of-concept on non-sacred trust land under existing leasing authorities (streamlined by **BAAJA / S. 5653** removing NEPA bottlenecks on Tribal trust resources) while the 24-month BLM escrow clock runs in parallel.
+
+---
+
+### 2. Single-Hub Annual Waterfall (85% Stress-Test vs. 100% Full Occupancy)  
+Once Phase 2 commercial ground leases are active—financed via private development bonds backed by executed 99-year leases—gross commercial rents flow directly into neutral third-party escrow and split automatically under the **40/40/20 Recursive Waterfall**:  
+
+| Allocation Tier | Split | 85% Occupancy (Conservative Floor) | 100% Occupancy (Full 80 Blocks) |
+| :--- | :---: | :---: | :---: |
+| **Net Distributable Ground Rent** | **100%** | ~$101.00M / yr | **~$118.82M / yr** |
+| **Sovereign Tribal Royalty** | **40%** | ~$40.40M / yr | **~$47.53M / yr** |
+| **1865 Lineage Beneficiary Dividend** | **40%** | ~$40.40M / yr | **~$47.53M / yr** |
+| **Recursive Reinvestment SLA Fund** | **20%** | ~$20.20M / yr | **~$23.76M / yr** |
+
+#### What the 20% Recursive Reinvestment SLA Fund Covers ($23.76M/yr at 100% Occupancy)  
+Ring-fenced permanently on-site to protect tenant capital investments over the 99-year lease lifecycle at $0.00 cost to local taxpayers:  
+* **Hard Infrastructure:** Continuous maintenance and upgrades for Tier-4 off-grid solar/wind microgrids, dark fiber, closed-loop water systems, and logistics corridors.  
+* **Workforce Upskilling:** Tuition-free vocational mastery programs (*Three Pillars of Knowledge*) in renewable energy, real estate, and entrepreneurship.  
+* **Local Governance:** Full operating budget for the hub's four-seat **VQPV Oversight Board** (Tribal Representative with sovereign veto, Beneficiary Representative, bonded Fiduciary Expert, and non-veto Local Regulatory Official).  
+
+---
+
+### 3. Target Anchor Mix & The 95% Human Labor Firewall  
+In exchange for a **70% reduction in land and energy overhead costs**, anchor tenants across four core sectors (**Renewable Energy Microgrids**, **Hyperscale Data Centers & Sovereign AI**, **Commercial Logistics**, and **Clean/Advanced Manufacturing**) execute a binding **95% Human Labor Mandate**:
+
+* **Payroll-Role Measurement:** Compliance is measured by **active, full-time payroll roles** across operational, maintenance, security, administrative, and managerial positions—not server rack count or headcount-per-acre ratios.  
+* **The 10% Computational Threshold:** If the annual cost of a human role is within 10% of an automated substitute, the position must remain human.  
+* **Shadow AI Audit:** Continuous monitoring of compute-to-payroll ratios and software deployment logs prevents white-collar or managerial hollowing via agentic AI.  
+* **300% Penalty Kernel:** Any uncured breach after a **10-day cure window** triggers an automatic **300% rent spike** back to unsubsidized market rates (with oversubscribed FROR waitlist tenants ready to backfill vacated blocks).  
+
+---
+
+### 4. Three-Lane Enforcement & Geopolitical Leverage  
+To prevent legislative or agency slow-walking, NUPA separates legal exposure from political and competitive pressure:
+
+1. **Indian Tucker Act (`28 U.S.C. § 1505`):** Protects Tribal treaty/trust claims and federal asset obligations.  
+2. **Tucker Act (`28 U.S.C. § 1491`) & Fifth Amendment:** Targets executive or agency obstruction (e.g., DOI/BLM blocking or delaying authorized transfers once the $2M FROR escrow establishes concrete commercial damages) and locks in Fifth Amendment Takings protections once 99-year CLT leases vest.  
+3. **Door A vs. Door B & Geopolitical Leapfrog:** Forces lawmakers into a binary public choice—authorize a $0.00-taxpayer-cost domestic job and debt-stabilization engine, or go on record blocking Tribal sovereignty and human labor protections while multinational firms capture the 70% overhead discount first via international NUPA protocols (**NUPA-NG** in Nigeria, **NUPA-LR** in Liberia).  
+
+---
+
 # The NUPA Architecture: Complete Publication Index  
 
 ### By Brandon Anthony Bedard (`brandonbedard.substack.com`)
